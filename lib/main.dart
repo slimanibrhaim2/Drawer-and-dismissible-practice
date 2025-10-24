@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:widgeet/gesture_example.dart';
 
 void main()=> runApp(MyApp());
 
@@ -69,9 +70,7 @@ class _DrawerExample extends State<DrawerExample> {
           ],
         ),
       ),
-      body: Center(
-        child: Text('hello from body'),
-      ),
+      body: DismissibleExample()
     );
   }
 }
